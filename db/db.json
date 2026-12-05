@@ -1,6 +1,30 @@
 {
   "announcements": [
     {
+      "id": "6b12968baff98002d7758af2",
+      "platform": "tiktok",
+      "title": "API Changelog｜Shop Performance Score & Product Score",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b12968baff98002d7758af2"
+    },
+    {
+      "id": 1663,
+      "platform": "shopee",
+      "title": "[Ação Necessária] Revise Dados Comerciais e de Contato na Shopee Open Platform",
+      "url": "https://open.shopee.com/announcements/1663"
+    },
+    {
+      "id": 1662,
+      "platform": "shopee",
+      "title": "Significant OpenAPI Updates to Open Platform, Order and Payment",
+      "url": "https://open.shopee.com/announcements/1662"
+    },
+    {
+      "id": 1661,
+      "platform": "shopee",
+      "title": "[Action Required] Review Business & Contact Information on Shopee Open Platform",
+      "url": "https://open.shopee.com/announcements/1661"
+    },
+    {
       "id": "6b114b2e57c8d602ded85fbf",
       "platform": "tiktok",
       "title": "Analytics API Changelog | Product Performance and Creator Open IDs",
