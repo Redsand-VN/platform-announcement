@@ -1,6 +1,48 @@
 {
   "announcements": [
     {
+      "id": 1679,
+      "platform": "shopee",
+      "title": "[BR] Welcome! Guia para Novos Desenvolvedores: Principais fluxos e dúvidas.",
+      "url": "https://open.shopee.com/announcements/1679"
+    },
+    {
+      "id": 1678,
+      "platform": "shopee",
+      "title": "[VN] Pickup Code Display Update for Instant Delivery Self-designed AWBs",
+      "url": "https://open.shopee.com/announcements/1678"
+    },
+    {
+      "id": 1677,
+      "platform": "shopee",
+      "title": "[TW][Important] Mandatory and Updated Product Attributes for Specific Categories",
+      "url": "https://open.shopee.com/announcements/1677"
+    },
+    {
+      "id": 1676,
+      "platform": "shopee",
+      "title": "Significant OpenAPI Updates to Product, Order and FBS",
+      "url": "https://open.shopee.com/announcements/1676"
+    },
+    {
+      "id": 1673,
+      "platform": "shopee",
+      "title": "[UPDATE]  [BR] New Rules for FBS Fiscal Document APIs – Date Postponed",
+      "url": "https://open.shopee.com/announcements/1673"
+    },
+    {
+      "id": 1672,
+      "platform": "shopee",
+      "title": "[ATUALIZAÇÃO] Novas Regras nas APIs de Documentos Fiscais FBS – data adiada",
+      "url": "https://open.shopee.com/announcements/1672"
+    },
+    {
+      "id": 1671,
+      "platform": "shopee",
+      "title": "[MY] SPX AWB Label Update from HVI to SPH",
+      "url": "https://open.shopee.com/announcements/1671"
+    },
+    {
       "id": "6b12968baff98002d7758af2",
       "platform": "tiktok",
       "title": "API Changelog｜Shop Performance Score & Product Score",
