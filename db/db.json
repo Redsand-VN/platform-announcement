@@ -1,6 +1,30 @@
 {
   "announcements": [
     {
+      "id": "6b1fe5f535d2f002c666bd55",
+      "platform": "tiktok",
+      "title": "For All Market：Affiliate API Sample Capability Update - Refundable Sample Launch and Free Sample API Enhancements",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b1fe5f535d2f002c666bd55"
+    },
+    {
+      "id": "6b1ff0e5b80a5502a57bd402",
+      "platform": "tiktok",
+      "title": "Finance  API Updates: Three new cost and adjustment fields in the Finance API",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b1ff0e5b80a5502a57bd402"
+    },
+    {
+      "id": "6b1f574b91627502bbe15565",
+      "platform": "tiktok",
+      "title": "Analytics API Changelog | Promotions, Shop Rankings, Subscriptions, and Shop Tab",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b1f574b91627502bbe15565"
+    },
+    {
+      "id": "6b1f8c5f33860102ab8c8ba2",
+      "platform": "tiktok",
+      "title": "Build and debug TikTok Shop integrations with TTS Open Toolkit",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b1f8c5f33860102ab8c8ba2"
+    },
+    {
       "id": 1664,
       "platform": "shopee",
       "title": "[IMPORTANTE][Reforma Tributária] Validação do valor total da NF-e em 01/01/2027",
