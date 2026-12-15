@@ -1,6 +1,24 @@
 {
   "announcements": [
     {
+      "id": "6b20e15e51bc9302ac8e0feb",
+      "platform": "tiktok",
+      "title": "For US Market: Introducing Shipping Evidence APIs",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b20e15e51bc9302ac8e0feb"
+    },
+    {
+      "id": "6b212bfcb80a5502a57f1a57",
+      "platform": "tiktok",
+      "title": "Introducing Product Property Recommendations and Post-view Search APIs",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b212bfcb80a5502a57f1a57"
+    },
+    {
+      "id": "6b2133652abcf402d2d86072",
+      "platform": "tiktok",
+      "title": "Introducing Shoppable Carousel APIs for Managing Shop Images and Photo Sets",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b2133652abcf402d2d86072"
+    },
+    {
       "id": "6b1fe5f535d2f002c666bd55",
       "platform": "tiktok",
       "title": "For All Market：Affiliate API Sample Capability Update - Refundable Sample Launch and Free Sample API Enhancements",
