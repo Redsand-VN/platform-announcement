@@ -1,6 +1,12 @@
 {
   "announcements": [
     {
+      "id": "6b24c703d3712f02b48d448d",
+      "platform": "tiktok",
+      "title": "Introducing Search Rankings and Customer Needs APIs",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b24c703d3712f02b48d448d"
+    },
+    {
       "id": "6b20e15e51bc9302ac8e0feb",
       "platform": "tiktok",
       "title": "For US Market: Introducing Shipping Evidence APIs",
