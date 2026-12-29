@@ -1,6 +1,24 @@
 {
   "announcements": [
     {
+      "id": "6b325ca6debea702becd205e",
+      "platform": "tiktok",
+      "title": "Get Category Attributes adds cascade_type for conditional attribute requirements",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b325ca6debea702becd205e"
+    },
+    {
+      "id": "6b325d6c4691bc02d387144d",
+      "platform": "tiktok",
+      "title": "Recommend Category — explains why a listing has no suggested category",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b325d6c4691bc02d387144d"
+    },
+    {
+      "id": 1742,
+      "platform": "shopee",
+      "title": "Atributo Inmetro para novas categorias - 04/01",
+      "url": "https://open.shopee.com/announcements/1742"
+    },
+    {
       "id": "6b31dacddebea702becc4381",
       "platform": "tiktok",
       "title": "Update shipping for orders affected by UniUni pickup suspension",
