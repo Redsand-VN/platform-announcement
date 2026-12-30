@@ -1,6 +1,24 @@
 {
   "announcements": [
     {
+      "id": 1747,
+      "platform": "shopee",
+      "title": "[IMPORTANTE][Reforma Tributária] Nova data de validação da NF-e: 06/01/2027",
+      "url": "https://open.shopee.com/announcements/1747"
+    },
+    {
+      "id": 1746,
+      "platform": "shopee",
+      "title": "[BR] [UPDATE] New Rules for FBS Fiscal Document APIs - January 11, 2027",
+      "url": "https://open.shopee.com/announcements/1746"
+    },
+    {
+      "id": 1745,
+      "platform": "shopee",
+      "title": "[ATUALIZAÇÃO] Novas Regras nas APIs de Documentos Fiscais FBS - 11/01/2027",
+      "url": "https://open.shopee.com/announcements/1745"
+    },
+    {
       "id": "6b325ca6debea702becd205e",
       "platform": "tiktok",
       "title": "Get Category Attributes adds cascade_type for conditional attribute requirements",
