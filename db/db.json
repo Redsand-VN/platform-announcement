@@ -1,6 +1,54 @@
 {
   "announcements": [
     {
+      "id": 1755,
+      "platform": "shopee",
+      "title": "[BR][IMPORTANT][Tax Reform] New NF-e Validation Date: January 12, 2027",
+      "url": "https://open.shopee.com/announcements/1755"
+    },
+    {
+      "id": 1754,
+      "platform": "shopee",
+      "title": "[IMPORTANTE][Reforma Tributária] Nova data de validação da NF-e: 12/01/2027",
+      "url": "https://open.shopee.com/announcements/1754"
+    },
+    {
+      "id": 1753,
+      "platform": "shopee",
+      "title": "[IMPORTANTE][Reforma Tributária] Nova data de validação da NF-e: 12/01/2027",
+      "url": "https://open.shopee.com/announcements/1753"
+    },
+    {
+      "id": 1751,
+      "platform": "shopee",
+      "title": "[BR] [IMPORTANT] Extension of Mandatory NF-e Integration for Instant Channels",
+      "url": "https://open.shopee.com/announcements/1751"
+    },
+    {
+      "id": 1750,
+      "platform": "shopee",
+      "title": "[IMPORTANT][Tax Reform] New NF-e Validation Date: January 6, 2027",
+      "url": "https://open.shopee.com/announcements/1750"
+    },
+    {
+      "id": 1749,
+      "platform": "shopee",
+      "title": "[ID] Mandatory Penetration Test Report Submission for Buyer PII Access",
+      "url": "https://open.shopee.com/announcements/1749"
+    },
+    {
+      "id": 1748,
+      "platform": "shopee",
+      "title": "[IMPORTANTE] Prorrogação integração obrigatória da NF-e canais Turbo/Instant",
+      "url": "https://open.shopee.com/announcements/1748"
+    },
+    {
+      "id": 1744,
+      "platform": "shopee",
+      "title": "[OBRIGATÓRIO] Tabela de Medidas obrigatória para categorias de Moda via Open API",
+      "url": "https://open.shopee.com/announcements/1744"
+    },
+    {
       "id": 1747,
       "platform": "shopee",
       "title": "[IMPORTANTE][Reforma Tributária] Nova data de validação da NF-e: 06/01/2027",
